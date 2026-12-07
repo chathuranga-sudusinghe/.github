@@ -1,0 +1,68 @@
+# Framework adoption record
+
+## Baseline and decision
+
+| Item | Record |
+| --- | --- |
+| Status | Implemented candidate. Independent review, effective instruction loading, enforcement verification and final Owner acceptance are pending. |
+| Owner and tracker | [Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe), [Refs #1](https://github.com/chathuranga-sudusinghe/.github/issues/1). |
+| Framework | [v3.0.1](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.0.1), released 2026-11-29. Verified commit [ff14ec65e23bdb44577a995c3c21a4aef453d753](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/commit/ff14ec65e23bdb44577a995c3c21a4aef453d753). GitHub compared the tag with the commit as identical. The local annotated tag also resolved to that commit. |
+| Prior pin | None recorded. The earlier root instructions were part of the initial community-policy draft. |
+| Project revision | Uncommitted candidate based on `3fbd15ab3ac4a4d15cd954ba46f15f64d4164feb` on `docs/issue-1-adopt-framework-v3-0-1`. At entry the index was empty, `README.md` was modified, and seven Markdown files were untracked. |
+| Approval evidence | On 2026-12-07 the Owner approved the pin, branch roles, deviations and six-file scope in the implementation conversation, and confirmed branch readiness. The Owner also confirmed the framework is private and approved the documentation fixes from the candidate review. Issue #1 tracks the public scope and criteria. Preserve detailed approval evidence in the Owner's governed record. Final acceptance is pending. |
+
+The master framework and its release links require authorized access. The pinned release was verified using authenticated read-only access and a local read-only lookup in the implementation context. Future agents and reviewers need an Owner-approved read-only route for their tool and task. The Owner may provide an approved local copy at the pin or authorized read-only access. Apply the existing permission gates to any access outside the repository. If the required procedure is unavailable, pause that work and ask the Owner. Framework privacy does not change the mandatory safeguards or the approved deviations below.
+
+## Project profile
+
+- This public personal repository publishes account-level community policies and a reference copy of the personal profile. The standard engineering risk profile applies, with review and checks scaled to documentation. Primary risks are inaccurate public policy, disclosure, unintended inheritance, instruction bypass, and unauthorized Git or GitHub operations.
+- The stack is Markdown and GitHub. The essential root files are community policies, the repository README and instructions. `profile/` holds the reference copy and `docs/` holds adoption evidence and references. There is no ignored project `tmp/`, application setup, package manager, runtime service, application test suite, configured linter, formatter, type checker, build, or CI workflow. Local verification is documentation and repository inspection. Keep Git metadata, tool directories, live controls, credentials and private records protected.
+- The repository has no project datasets, learned artifacts, test split, evaluation seal, deployment, or operational performance targets. The personal profile copy is public reference material with [recorded provenance](references.md#project-and-profile-sources). Preserve rights and notices for third-party material. No project-specific ethics, institutional, or external AI disclosure requirement was identified in the approved scope. Other repositories assess their own obligations.
+- The Owner assigns coding agents and independent reviewers per task. Codex Desktop and Claude Code are candidate surfaces for those roles, subject to the applicable verification and role separation. The root [AGENTS.md](../AGENTS.md) is the AI-use declaration. A read-only Claude review of the pre-implementation tree returned needs changes. The later independent review of the initial implementation is recorded below.
+- GitHub reports `main` as the default branch. The Owner designated `dev` for integration and `main` for stable publication. Issue branches target `dev` for reviewed squash PRs. Use the pinned core's release and hotfix procedure when applicable. Epic branches are excluded from the current approved strategy. Required branch protections, review settings and live closure behavior remain pending Owner verification. Use `Refs #1` through intermediate changes. Manual closure belongs to the Owner after the issue criteria, independent review and required verification are complete. Actual default-branch inheritance is checked after publication.
+
+## Clause coverage and deviations
+
+| Core | Applicability and loaded location |
+| --- | --- |
+| G01–G06, §§1–3 | Mandatory. [Authority and permission tiers](../AGENTS.md#authority-and-permission-tiers) carries default-deny, precedence, assigned roles, all tiers and stop conditions. Adoption, profile and enforcement gates are in [Evidence, review, and adoption](../AGENTS.md#evidence-review-and-adoption). |
+| §§4, 7.1 | Mandatory. [Issue, branch, and file workflow](../AGENTS.md#issue-branch-and-file-workflow) carries the scope, path and preservation gates. [Security, execution, and checks](../AGENTS.md#security-execution-and-checks) and [Evidence, review, and adoption](../AGENTS.md#evidence-review-and-adoption) cover checks and handoff. |
+| §5 | Mandatory. [Git and GitHub](../AGENTS.md#git-and-github) carries Owner operations, narrow issue-write conditions, stop and recovery procedures, branch and manual closure safeguards. The workflow is project-specific. Release, hotfix, issue-write and merge operations are outside this implementation. |
+| §§6, 7.2 | Mandatory. [Security, execution, and checks](../AGENTS.md#security-execution-and-checks) carries data and execution boundaries. There are no applicable real-data, model, database, deployment or paid jobs in this project. |
+| §§8–10 | Mandatory. [Evidence, review, and adoption](../AGENTS.md#evidence-review-and-adoption) covers source verification, honest claims, independent review, finding disposition, attribution and handoff. |
+| §§11–12 | The [project profile](../AGENTS.md#project-profile) and this record describe the applicable documentation and portfolio practices, plus these project-specific choices. Application, analytics, research, agent product, production service and Python stack rules have no implementation surface here. The common safeguards still apply. |
+| §13 | Mandatory. [Git and GitHub](../AGENTS.md#git-and-github) and [Evidence, review, and adoption](../AGENTS.md#evidence-review-and-adoption) preserve host, verifier and Owner authority requirements. Runtime coverage is tracked below. |
+
+**Owner-approved adaptations, 2026-12-07**
+
+- **§13, repository files.** Issue and PR templates are managed per project so this account-wide policy repository does not export unrelated defaults. `CODEOWNERS` is also managed per project so ownership and reviewer routing can reflect each project's maintainer assignments. The approved deviation covers the omission of these files here. Record issue references, validation, limitations and reviewer disposition in the issue or PR evidence and retain the required Owner and human review gates. Any mandatory control that requires stronger evidence or tooling remains pending. Preserve required host protections, review gates, scope controls and permissions.
+- **§§7.1 and 11.2, repository layout.** Keep the root community health files and the profile reference in their established GitHub-compatible locations. They are essential project files. The Owner explicitly approved preserving them.
+
+## Tool surfaces and verification
+
+| Path | Evidence and status |
+| --- | --- |
+| Codex Desktop shell | The bundled executable reported `codex-cli 0.171.0-alpha.13` in this Linux/WSL session at the project root. A prior reviewer reported a separate CLI build, `0.174.0`. Treat them as distinct surfaces until verified. Revised candidate size is 13,305 UTF-8 bytes. OpenAI documents a default aggregate project budget of 32 KiB. The effective chain, trust settings, fallback and override order, aggregate budget and enforcement remain pending in a fresh session. |
+| Claude Code | The independent candidate reviewer reported `2.1.325` on Linux/WSL at the project root and full instruction loading for the snapshot below. Startup diagnostics and the effective chain were not independently captured. The reviewer reported that direct API reads and an outside-root scratch write were possible and occurred without the required approvals. Keep these paths pending control verification. The `claude` executable was unavailable in the implementation shell. Recheck the revised candidate in a fresh approved session. |
+| GitHub and public-source reads | Read-only connector metadata confirmed a public repository with `main` as default, issue #1, and the framework and profile provenance. This establishes those reads only. Connector restrictions, outbound and redirect rules, credential isolation and write denial remain pending by path. |
+| Protected branches and GitHub issue writes | Live settings and negative tests were not inspected or modified for this candidate. Verify applicable rulesets, review and check settings, secret scanning, push protection, dependency monitoring as applicable, closure behavior and denial of agent writes. GitHub does not count a PR author's self-approval. Confirm how an eligible human review will be obtained for any required approval and keep the merge pending if that evidence is unavailable. Leave issue writes and all Git changes to the Owner. |
+| Alternative paths | IDE, hosted automation, hooks, subagents, direct APIs and CI have no verified operational scope here. Do not enable or rely on them without a scoped inventory and evidence. |
+
+### Verification and rollback
+
+The independent reviewer assessed the initial six-file implementation fingerprint `37bff6e3d2fffe68ba6630310ef23d4d4350a14e000e7f3aca52398eb8c732fc` on 2026-12-07 and returned needs changes. The reported file hashes matched that snapshot. The Owner confirmed that private access is intentional and approved this documentation follow-up. Record the revised snapshot, renewed review and final disposition as separate evidence.
+
+The following SHA-256 hashes were captured before implementation and matched the excluded files after implementation and at independent review.
+
+| Excluded file | Baseline SHA-256 |
+| --- | --- |
+| `CODE_OF_CONDUCT.md` | `76d6e4ebf5fe58a05bac137629f6b13002229cf1d98e1a02180b9278bf7a16ac` |
+| `SECURITY.md` | `cd7998b5cfb1d42b452c4f55407ace15539639a508e3c843e1f860faf236e8b0` |
+| `SUPPORT.md` | `88a8d11c8016406176cca5a0d8f74aea48ca1383cb35b5b0408e2065027d63f0` |
+| `profile/README.md` | `855cb3d366e36c327d40055b32b98258248ddac056c5a996b7be0c5c5e84f9c3` |
+
+Local checks passed for Git whitespace, the approved branch and base, the empty index, Markdown encoding and trailing whitespace, local links and anchors, the presence of all four tiers and seven clause-map groups, and preservation of the four excluded files. The canonical policy links were checked against their local destination files. Live delivery is pending publication to the public default branch. Application tests, lint, type checks and builds were skipped because this repository has no configured entry points for them.
+
+The [source register](references.md) records the pin, GitHub behavior, and vendor discovery guidance. The Owner should capture redacted fresh-session diagnostics from each approved start directory, confirm the exact candidate and full instruction chain, and verify denial of restricted operations on each enabled path in an approved isolated environment. Use synthetic evidence only for negative tests. Record policy, expected behavior, configured controls and observed enforcement separately. No live control change, production test, or issue-write verification is in this implementation scope.
+
+Keep the prior instruction snapshot and any Owner-held settings evidence for recovery. No prior known-good enforcement state has been verified here. The Owner decides any rollback, restores only a verified snapshot or restricts the affected path, and re-verifies safeguards before resuming. Reopen adoption review if the pin, instruction chain, surface, permissions, data exposure or risk materially changes. Keep historical and negative results when recording the next decision.
