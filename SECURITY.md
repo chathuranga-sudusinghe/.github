@@ -1,11 +1,9 @@
 # Security Policy
 
-## Report a vulnerability privately
+Report vulnerabilities privately through **Report a vulnerability** in the affected repository's security area if available. For unauthorized access, confidential source disclosure, credential exposure, or unavailable private reporting, email [Chathuranga Sudusinghe](mailto:chathuranga.cont@gmail.com) with a sanitized summary and request a secure channel for sensitive evidence. Keep these details out of public GitHub threads. [GitHub private reporting guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
 
-In the affected repository, go to **Security and quality** and choose **Report a vulnerability** if available. If private reporting is unavailable, email [the project owner](mailto:chathuranga.cont@gmail.com) with a brief, sanitized summary and ask how to share sensitive evidence securely. Keep vulnerability details out of public issues, discussions, and pull requests. [GitHub private reporting guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
+Include the affected repository, component and revision, observed behavior, likely impact, and last known exposure time if relevant. Share only evidence you may disclose. Withhold secrets and private data and limit verification to authorized systems. Consult the project for supported versions.
 
-Include the repository or component, affected version or revision, observed behavior, and likely impact. Share only evidence you are permitted to disclose. Remove credentials and private or confidential data. Limit verification to systems you control or are authorized to test.
+Reports are triaged privately, with containment, evidence preservation, recovery, and notifications handled as appropriate. Coordinate disclosure timing so affected users have time to mitigate.
 
-## Scope and disclosure
-
-Check the affected project for supported versions and maintenance status. The owner will assess the report and coordinate mitigation, disclosure timing, and attribution as appropriate. Please coordinate before publishing details so affected users have an opportunity to mitigate.
+Account policies cover [governance](https://github.com/chathuranga-sudusinghe/.github/blob/dev/GOVERNANCE.md), [copyright](https://github.com/chathuranga-sudusinghe/.github/blob/dev/COPYRIGHT.md), [intellectual property](https://github.com/chathuranga-sudusinghe/.github/blob/dev/docs/intellectual-property.md), [contributor access](https://github.com/chathuranga-sudusinghe/.github/blob/dev/docs/contributor-access.md), and [repository security](https://github.com/chathuranga-sudusinghe/.github/blob/dev/docs/repository-security.md).
