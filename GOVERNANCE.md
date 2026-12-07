@@ -1,0 +1,32 @@
+# Repository governance
+
+[Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe) retains final authority over direction, access, change acceptance, merges, releases, licensing, deployment, publication, and intellectual property decisions for repositories owned by `chathuranga-sudusinghe`, subject to applicable rights and agreements. Vora Open Research and all organization-owned repositories are outside this policy. Assess rights separately for `retail-demand-framework` and obtain any required collaborator consent.
+
+## Classify before sharing
+
+| Project classification | Operating policy |
+| --- | --- |
+| Private proprietary | Keep confidential implementations private. Grant approved access only when the available permission level and agreements meet the project's needs. |
+| Public portfolio with reserved rights | Publish approved demonstrations and original material suitable for public copying through GitHub. State the project and asset permissions. Keep confidential implementations separate. |
+| Explicitly licensed open source | Publish the approved license and its scope. Retain upstream notices, third-party terms, and existing grants. |
+| Collaborative | Establish authority and rights per asset before access, licensing, reuse, or release. Record contributors, agreements, and unresolved questions privately. |
+
+### Sole-owned designation
+
+A sole-owned project is one in which Chathuranga Sudusinghe holds the copyright economic rights in the project’s original material, whether created directly or validly assigned, and retains repository governance authority. This designation is separate from the repository classifications above. An open-source project can be sole-owned while its existing license remains in effect. Upstream and third-party assets keep their own ownership and terms. The collaborative project `retail-demand-framework` is assessed separately.
+
+Chathuranga Sudusinghe confirms the designation from the rights records and states it in the project README or local copyright notice. State the assignment requirement there before accepting contributions. Refer unclear terms for clarification before submission or acceptance. Accepting a contribution grants no repository governance authority. A signed assignment of the applicable copyright economic rights in new original work is required before acceptance. Preserve the contributor’s attribution and applicable moral rights. Apply existing licenses and third-party terms to material they cover. See the [contributor access policy](docs/contributor-access.md#onboard).
+
+Classify individual assets separately when a repository contains mixed material. Follow the [intellectual property policy](docs/intellectual-property.md) before publication or a license change.
+
+## Contributions and releases
+
+- Use an issue for scoped work and record acceptance criteria before implementation. External pull requests target the integration branch specified by the project, normally `dev`. Use non-closing issue references. For example, use `Refs #3` for this repository’s centralized policies. Chathuranga Sudusinghe closes issues manually once the acceptance criteria, review, and required checks are satisfied.
+- `dev` is the default and integration branch for this repository and the baseline branch model for personal projects. Verify each project's live configuration. `main` is reserved for stable releases. For release pull requests to `main`, verify the incoming commits, review, required checks, resolved conversations, and release evidence before merging, tagging, or publishing.
+- Release pull requests, protected branch merges, and authorization of releases and deployments are reserved to `chathuranga-sudusinghe`. Contributors may propose and review work. Where GitHub permits public PR creation, a contributor can still open a PR to a protected branch. Apply the policy at review and merge, and enforce update and tag restrictions through supported [repository controls](docs/repository-security.md).
+- Use independent review scaled to risk. Obtain qualified independent human review before release or operational reliance for consequential AI use or scientific claims. Keep the affected decision pending if required review or checks are unavailable. For projects with a sole maintainer, use the [independent review procedure](docs/repository-security.md#independent-review-for-sole-maintainer-repositories).
+- Before publishing code, data, models, artifacts, or results, verify sharing rights, attribution, evidence, and known limitations. Record consequential decisions and corrections in the affected project.
+
+## AI agent operations
+
+Any AI assistance follows the operational instructions approved for that project. See [AGENTS.md](AGENTS.md) and the [adoption record](docs/adoption.md) for role assignment, scope approval, acceptance, and restricted Git and GitHub operations.
