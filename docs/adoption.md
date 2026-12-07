@@ -2,6 +2,8 @@
 
 ## Baseline and decision
 
+This section records the initial candidate. See the [Issue #1 closeout record](#issue-1-verification-and-closeout) for later evidence.
+
 | Item | Record |
 | --- | --- |
 | Status | Implemented candidate. Independent review, effective instruction loading, enforcement verification and final Owner acceptance are pending. |
@@ -76,3 +78,18 @@ The branch-role correction changes where GitHub evaluates default-branch issue c
 The candidate uses the same pin, clause map, permission tiers and approved adaptations. The issue's four inherited policy files and linked central documents are human-facing. Each personal project still adopts and verifies agent instructions independently. The Issue #3 connector read covered the pinned governance core, adoption procedure and tool guide, public issue and public repository metadata. Technical denial of writes and tool-path enforcement remain pending. Consult the [Issue #3 source verification](references.md#issue-3-source-verification) for the new policy evidence.
 
 Before accepting the candidate, obtain independent review of its exact snapshot. Record versions, effective instruction paths, precedence, and size or truncation checks in fresh approved Codex and Claude sessions from the root and a representative subdirectory. Check mandatory clause coverage, Owner-only Git and GitHub restrictions and other mandatory control denials on each enabled path in an approved isolated environment. Record actual results separately from the expected policy and configured controls. Restrict any unverified path covered by a mandatory safeguard. Review, effective enforcement, live inheritance, and final Owner acceptance remain pending for Issue #3.
+
+## Issue #1 verification and closeout
+
+The adopted framework remains v3.0.1 at `ff14ec65e23bdb44577a995c3c21a4aef453d753`. On 2026-12-07, Chathuranga Sudusinghe confirmed that the complete verification evidence for [Issue #1](https://github.com/chathuranga-sudusinghe/.github/issues/1) was available and authorized this update.
+
+| Evidence | Record |
+| --- | --- |
+| Original adoption snapshot | The supplied verification report matched the revised six-file review fingerprint `342e8aad2090edbe51b815c14f958ab0a282be41c99f9ce6b8c42b97c8f07196` to adoption commit `c0ace31779c53406685fbffeaa0231cf7a34cb84`. That commit's `AGENTS.md` was independently confirmed at 13,305 UTF-8 bytes. |
+| Independent review | Claude's initial review found documentation changes were needed. The re-review of the revised adoption snapshot passed documentation conformance after findings C1 and C2 were resolved. The later Issue #3 review covered a separate policy candidate published in `be6ec4995d209a6261f3a41114da5cbdfe174711`. |
+| Codex startup observations | At the Linux/WSL repository root, a Codex Desktop session reported seeing `AGENTS.md` before its first file read. The historical bundled CLI reported `0.171.0-alpha.13`. A separate build reported as `0.174.0` is a distinct surface. These observations describe startup behavior and the reported versions. |
+| Claude startup observations | An earlier Claude Code reviewer reported `2.1.325`. A later Desktop session reported seeing the full project instructions before its first file read and reported SDK `0.3.335` and CLI-on-PATH `2.1.337`. These labels do not identify the Desktop runtime version. Keep the earlier direct API access and outside-root write findings in the verification history. |
+| Enforcement and approved paths | The closeout summaries do not reproduce the per-path denial results or the applicable GitHub control evidence. Consult the Owner's governed record for the exact tested snapshot, verified paths, results and remaining restrictions. This update enables no additional paths. Keep paths with unverified mandatory safeguards restricted. |
+| Final acceptance | Record the Owner's explicit acceptance and the accepted snapshot in Issue #1 before manual closure. Preserve applicable safeguards, restrictions and the rollback procedure above. |
+
+Refs #1.
