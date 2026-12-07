@@ -40,6 +40,8 @@ The master framework and its release links require authorized access. The pinned
 - **§13, repository files.** Issue and PR templates are managed per project so this account-wide policy repository does not export unrelated defaults. `CODEOWNERS` is also managed per project so ownership and reviewer routing can reflect each project's maintainer assignments. The approved deviation covers the omission of these files here. Record issue references, validation, limitations and reviewer disposition in the issue or PR evidence and retain the required Owner and human review gates. Any mandatory control that requires stronger evidence or tooling remains pending. Preserve required host protections, review gates, scope controls and permissions.
 - **§§7.1 and 11.2, repository layout.** Keep the root community health files and the profile reference in their established GitHub-compatible locations. They are essential project files. The Owner explicitly approved preserving them.
 
+The [Issue #6 pilot](#issue-6-template-placement) supersedes the template-placement portion of the §13 adaptation above. `CODEOWNERS` remains project-specific.
+
 ## Tool surfaces and verification
 
 | Path | Evidence and status |
@@ -93,3 +95,15 @@ The adopted framework remains v3.0.1 at `ff14ec65e23bdb44577a995c3c21a4aef453d75
 | Final acceptance | Record the Owner's explicit acceptance and the accepted snapshot in Issue #1 before manual closure. Preserve applicable safeguards, restrictions and the rollback procedure above. |
 
 Refs #1.
+
+## Issue #6 template placement
+
+On 2026-12-07, Chathuranga Sudusinghe approved the hybrid pilot in the implementation conversation. [Issue #6](https://github.com/chathuranga-sudusinghe/.github/issues/6) records the scope, publication conditions, and acceptance criteria. This succeeds the template-placement portion of the original §13 adaptation above. The v3.0.1 pin and mandatory safeguards still apply. The pilot provides one default bug or documentation issue form, one chooser configuration, and one Markdown PR template. Specialized templates, `CODEOWNERS`, licenses, workflows, and project-specific controls remain repository-local.
+
+The pilot applies to eligible personal repositories. Vora Open Research and organization-owned repositories are excluded. Confirm the affiliation and local overrides of any affected personally hosted repository before publishing the defaults. Preserve separate contribution and licensing terms for `retail-demand-framework`. Keep `dev` as the default and integration branch and `main` for stable releases.
+
+The read-only inventory checked default-branch paths in the 22 other public repositories. It looked for issue templates and chooser configuration in `.github/ISSUE_TEMPLATE/` and a legacy issue template at the root. It checked the root, `.github/`, and `docs/` for a single PR template or a `PULL_REQUEST_TEMPLATE/` directory. The inventory found a local PR template in `retail-demand-framework` and no local issue-template sets in those public path checks. Private inventory details are kept out of this public record. Private overrides and any personally hosted Vora Open Research exclusions require confirmation before publication.
+
+The [source-to-decision record](references.md#issue-6-template-pilot) and [rollout checklist](repository-setup-checklist.md#template-pilot-rollout) define the evidence and publication conditions. Template inheritance and local overrides require live verification. Templates do not change required review, approvals, or enforcement. Record outcomes and any exceptions before manual issue closure. If rollback is needed, revert or remove the defaults through an Owner-reviewed change on `dev`, then verify fallback and local overrides again.
+
+Refs #6.
