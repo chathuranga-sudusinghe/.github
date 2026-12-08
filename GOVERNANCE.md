@@ -7,9 +7,11 @@
 | Project classification | Operating policy |
 | --- | --- |
 | Private proprietary | Keep confidential implementations private. Grant approved access only when the available permission level and agreements meet the project's needs. |
-| Public portfolio with reserved rights | Publish approved demonstrations and original material suitable for public copying through GitHub. State the project and asset permissions. Keep confidential implementations separate. |
+| Public portfolio with reserved rights | Publish eligible existing repositories in place after the [publication gate](docs/repository-setup-checklist.md#in-place-public-release-readiness). Preserve engineering history and hosted records wherever disclosure is legally and securely permissible. State the project and asset permissions. Keep confidential material private. |
 | Explicitly licensed open source | Publish the approved license and its scope. Retain upstream notices, third-party terms, and existing grants. |
 | Collaborative | Establish authority and rights per asset before access, licensing, reuse, or release. Record contributors, agreements, and unresolved questions privately. |
+
+A repository is eligible for proprietary portfolio publication when it belongs to the personal account `chathuranga-sudusinghe`, qualifies for the public portfolio with reserved rights classification, and has verified ownership of the original material proposed for proprietary licensing and verified permission to disclose every other asset in scope. Apply the sole-owned designation rules where applicable. Keep collaborative and excluded projects outside this procedure, and withhold confidential material from disclosure.
 
 ### Sole-owned designation
 
@@ -19,6 +21,8 @@ Chathuranga Sudusinghe confirms the designation from the rights records and stat
 
 Classify individual assets separately when a repository contains mixed material. Follow the [intellectual property policy](docs/intellectual-property.md) before publication or a license change.
 
+Keep `enterprise-ai-ml-engineering-framework` deferred for separate assessment. The existing exclusions for Vora Open Research, organization-owned repositories, and the separate rights process for `retail-demand-framework` apply to portfolio publication.
+
 ## Contributions and releases
 
 - Use an issue for scoped work and record acceptance criteria before implementation. External pull requests target the integration branch specified by the project, normally `dev`. Use non-closing issue references. For example, use `Refs #3` for this repository’s centralized policies. Chathuranga Sudusinghe closes issues manually once the acceptance criteria, review, and required checks are satisfied.
@@ -26,6 +30,7 @@ Classify individual assets separately when a repository contains mixed material.
 - Release pull requests, protected branch merges, and authorization of releases and deployments are reserved to `chathuranga-sudusinghe`. Contributors may propose and review work. Where GitHub permits public PR creation, a contributor can still open a PR to a protected branch. Apply the policy at review and merge, and enforce update and tag restrictions through supported [repository controls](docs/repository-security.md).
 - Use independent review scaled to risk. Obtain qualified independent human review before release or operational reliance for consequential AI use or scientific claims. Keep the affected decision pending if required review or checks are unavailable. For projects with a sole maintainer, use the [independent review procedure](docs/repository-security.md#independent-review-for-sole-maintainer-repositories).
 - Before publishing code, data, models, artifacts, or results, verify sharing rights, attribution, evidence, and known limitations. Record consequential decisions and corrections in the affected project.
+- For an in-place private-to-public change, Chathuranga Sudusinghe approves the exact disclosure scope and operates the visibility change after documented [Owner-led legal and licensing due diligence](docs/intellectual-property.md#proprietary-portfolio-licensing-standard-v10), independent human security review, and verification of the [publication gate](docs/repository-setup-checklist.md#in-place-public-release-readiness). Keep the repository private while required evidence or any material legal, licensing, confidentiality, or security finding remains unresolved.
 
 ## AI agent operations
 

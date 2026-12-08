@@ -107,3 +107,38 @@ The read-only inventory checked default-branch paths in the 22 other public repo
 The [source-to-decision record](references.md#issue-6-template-pilot) and [rollout checklist](repository-setup-checklist.md#template-pilot-rollout) define the evidence and publication conditions. Template inheritance and local overrides require live verification. Templates do not change required review, approvals, or enforcement. Record outcomes and any exceptions before manual issue closure. If rollback is needed, revert or remove the defaults through an Owner-reviewed change on `dev`, then verify fallback and local overrides again.
 
 Refs #6.
+
+## Issue #14 repository protection
+
+On 2026-12-08, Chathuranga Sudusinghe approved four layered rulesets for this repository and a manual independent-review workflow with a native approval count of zero. The implementation snapshot starts at `8932bd993f918eb2346e9f5cfd324138534781d1` on `chore/issue-14-repository-protection`. The adopted v3.0.1 pin remains in effect. See [Issue #14](https://github.com/chathuranga-sudusinghe/.github/issues/14), the [source record](references.md#issue-14-repository-protection), and the [Owner procedure](repository-setup-checklist.md#repository-ruleset-import-and-verification).
+
+| Evidence | Record |
+| --- | --- |
+| Live configuration readback | Read-only GitHub results showed four Active rulesets, protected `dev` and `main` branches, and Read access for the designated reviewer. The branch and all-tag targets, rules, bypasses, and zero approval count matched the reusable templates, which use Disabled for import. |
+| Manual review | A native approval count of zero allows an otherwise compliant PR to be merged without a platform-required approval. Recorded independent human review remains mandatory under the [sole-maintainer procedure](repository-security.md#independent-review-for-sole-maintainer-repositories). Review depth can scale with risk under the [governance policy](../GOVERNANCE.md#contributions-and-releases). |
+| Verification limits | Readback establishes the production ruleset configuration. The sandbox results cover the actors and operations exercised there. Production security behavior, recovery readiness, and the full production release-access boundary remain unverified. Keep account-level verification evidence in the Owner's private record. |
+
+### Independent review follow-up
+
+The Issue #14 implementation session read the authorized governance core, adoption procedure, and tool guidance at `ff14ec65e23bdb44577a995c3c21a4aef453d753` and obtained the live configuration through an authorized read-only GitHub connector. The independent review could not reproduce those reads.
+
+Both `update` rules omit `parameters`, matching the Owner's original GitHub exports and the live branch-update and tag-integrity rules. The official create-request schema makes the parent optional and requires the boolean `update_allows_fetch_and_merge` when that object is supplied. No JSON change was required. All four templates passed local validation against the fully resolved request schema and matched the live targets, rules, and bypass actors with Disabled as the template baseline. The attached schema matched the upstream Git blob at commit `eda9ff5eb228a9b9ff65ea6f0de0bc210dd48bd9`. See [schema provenance and validation](references.md#ruleset-schema-validation).
+
+### Isolated sandbox validation
+
+The Owner tested the four rulesets in the public [repository protection sandbox](https://github.com/chathuranga-sudusinghe/repository-protection-sandbox) on 2026-12-08. Production rulesets were already Active when the isolated tests ran. This was a rollout-order deviation. Future adoptions follow the isolated-first sequence in the [setup checklist](repository-setup-checklist.md#repository-ruleset-import-and-verification).
+
+| Area | Owner-observed results | Independent readback |
+| --- | --- | --- |
+| Import and settings | All four JSON files imported through the GitHub UI. Saved-settings readback and activation passed. | The connector returned four Active sandbox rulesets. Targets, rules, and bypass modes matched the local templates after accounting for Active versus Disabled. Both `dev` and `main` reported protected. |
+| Branch updates | Owner direct push to `dev`, deletion of protected `main`, and force-push to `dev` each returned `GH013`. A push to an unprotected feature branch succeeded. Write collaborator merges into `dev` and `main` were blocked. The Owner's squash merge into `dev` and merge commit from `dev` into `main` succeeded. | GitHub records the Owner as the merging actor for [sandbox PR #1](https://github.com/chathuranga-sudusinghe/repository-protection-sandbox/pull/1) and [sandbox PR #3](https://github.com/chathuranga-sudusinghe/repository-protection-sandbox/pull/3). Their resulting commits have one and two parents, respectively. |
+| Review conversations | An unresolved review conversation blocked the merge, including for the Owner. The authorized bypass became available after the Owner resolved the conversation. | GitHub records the subsequent Owner merge in [sandbox PR #2](https://github.com/chathuranga-sudusinghe/repository-protection-sandbox/pull/2). |
+| Tags and access | Owner tag creation succeeded through the configured bypass. Updating and deleting an existing tag were rejected, and the original tag commit was preserved. Write collaborator tag creation rejection was manually confirmed without terminal evidence. After temporary collaborator access was removed, effective permission returned to Read. | Saved tag rules confirmed separate creation and integrity rules targeting all tags. |
+| Release | The public user did not have a release creation button. Immutable release publication succeeded, and published tag and asset editing were locked in the UI. | The [sandbox release](https://github.com/chathuranga-sudusinghe/repository-protection-sandbox/releases/tag/v0.0.4-release-test) returned `immutable: true` and the expected asset metadata. See the [evidence record](references.md#sandbox-evidence). |
+| Public reads | Public repository metadata, README, and repository file retrieval succeeded. | The connector read public visibility, repository metadata, and README content. |
+
+The sandbox tag `v0.0.2-unauthorized-test` was accidentally created with authorized Owner credentials. It provides no evidence of unauthorized creation. GitHub's default branch safeguard rejected the initial deletion attempt against `dev`. The later `main` deletion returned `GH013` and demonstrated the custom rule. Direct push to `main` was not independently tested. The release checks covered UI restrictions and API status, and no API mutation probes were run.
+
+Public portfolio repositories must remain accessible for legitimate professional evaluation by recruiters, developers, and AI-assisted analysis tools. Preserve public reading, documentation retrieval, architecture analysis, technical skill extraction, and inspection of public engineering history. Public access does not grant unrestricted intellectual property reuse or supersede applicable licensing terms. The sandbox reads establish access on the tested paths. Compatibility with every third-party AI tool remains unverified.
+
+Close Issue #14 manually after verifying its acceptance criteria and recording the disposition of remaining evidence gaps. Refs #14.
