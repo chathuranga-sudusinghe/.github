@@ -142,3 +142,42 @@ The sandbox tag `v0.0.2-unauthorized-test` was accidentally created with authori
 Public portfolio repositories must remain accessible for legitimate professional evaluation by recruiters, developers, and AI-assisted analysis tools. Preserve public reading, documentation retrieval, architecture analysis, technical skill extraction, and inspection of public engineering history. Public access does not grant unrestricted intellectual property reuse or supersede applicable licensing terms. The sandbox reads establish access on the tested paths. Compatibility with every third-party AI tool remains unverified.
 
 Close Issue #14 manually after verifying its acceptance criteria and recording the disposition of remaining evidence gaps. Refs #14.
+
+## Issue #18 review policy and framework adoption
+
+On 2026-12-10, Chathuranga Sudusinghe approved the six-file implementation scope for [Issue #18](https://github.com/chathuranga-sudusinghe/.github/issues/18), accepted F-16, and authorized the README landing page and this append-only record. The open issue was read back with the expanded scope. This approval covers implementation of those two changes and leaves review-driven corrections for F-01 through F-15 subject to separate approval.
+
+| Item | Evidence and status |
+| --- | --- |
+| Baseline and candidate | The branch `docs/issue-18-risk-based-review-policy` starts at `4bc080cf85e04994eff03e63167c0778f484f484` on `dev`. The four-file candidate supplied for technical review was verified at fingerprint `152b2e000984cd231c5c9f0ee1e8f670d7ba9419543647af87bf1930512cdde2` before the scope extension. The README and this entry are additional changes and require review as part of the revised candidate. |
+| Framework baseline and local adaptation | AI Agent Governance Framework v3.0.1 remains pinned at `ff14ec65e23bdb44577a995c3c21a4aef453d753`. The proposed low-risk solo path would change the local manual independent-review requirement described in the [Issue #14 record](#issue-14-repository-protection). The existing [sole-maintainer procedure](repository-security.md#independent-review-for-sole-maintainer-repositories) governs the amendment. Approval of the proposed replacement remains pending. |
+| Review and verification | F-16 is Owner-accepted. Disposition of the reported Claude findings and any review-path incident assessment remain pending. Record local documentation checks against the corresponding candidate snapshot. Independent technical re-review, required independent human review, separately authorized isolated scenarios, and current destination control evidence remain pending. The Issue #14 readback and sandbox results are historical evidence for their recorded scope. |
+| Acceptance, activation, and recovery | Exact-revision Owner acceptance and policy activation are pending. The current review policy remains effective. Capture and verify the applicable destination configuration and recovery baseline through the [activation procedure](repository-setup-checklist.md#review-policy-verification-and-activation) before relying on the replacement. |
+| AI/ML Engineering Framework | The issue records v3.0.0 as under development. Release verification, approval of the exact pin, and destination adoption remain pending under the [framework adoption policy](../GOVERNANCE.md#framework-adoption). |
+
+Refs #18.
+
+### Issue #18 technical review disposition
+
+On 2026-12-10, Chathuranga Sudusinghe approved the findings dispositions and authorized the corrections within the six-file scope. Claude's technical review covered the four-file fingerprint recorded above. The F-16 change and the earlier append produced the six-file correction baseline `5078bd0bb7fbb4a601734f479e25add7a2206f90b3e87899f22c09495c042a5a`. The table records disposition of the findings. Required independent human review and acceptance of the corrected snapshot are separate decisions.
+
+| Finding | Owner-approved disposition | Correction or evidence |
+| --- | --- | --- |
+| F-01 | Accepted as an evidence gap | The pinned clauses support a conditional Owner-reviewed path that preserves applicable independent review and host safeguards. See the [compatibility assessment](references.md#issue-18-technical-review-verification). |
+| F-02 | Accepted | Restored direct pre-activation review links and the distinction between zero native approvals and required manual review. |
+| F-03 | Accepted | Defined central policy activation and the separate destination review decision. |
+| F-04 | Partially accepted | Named validation, instruction, ownership, ruleset and evidence changes in escalation. Classification uses the currently approved baseline. Periodic sampling was left for separate consideration. |
+| F-05 | Accepted | Distinguished authorized AI assistance, human implementation, and review-only support. |
+| F-06 | Accepted | Preserved reviewer access, evidence and release boundaries wherever independent review applies after activation. |
+| F-07 | Accepted | Added pending-adoption conditions, restrictions and reassessment triggers. |
+| F-08 | Accepted | Defined approved public scope and required review evidence before public exposure. |
+| F-09 | Partially accepted | Moved issue-specific activation status out of the durable procedures. The README and adoption record link to the actual local status. GitHub's fallback applies to supported community files. |
+| F-10 | Accepted | Updated the project README example with central revision, local review status, pending and inapplicable examples, and adaptable evidence links. |
+| F-11 | Accepted | Defined one Owner recovery procedure for approved baseline restoration, restrictions and re-verification. |
+| F-12 | Partially accepted | Added applicability criteria. The enterprise project's portfolio publication deferral remains separate from its adoption applicability decision. |
+| F-13 | Accepted | Consolidated project record requirements and retained activation-specific control checks. |
+| F-14 | Accepted as a verification gap | Documented independent [authoritative source checks and evidence limits](references.md#issue-18-technical-review-verification). |
+| F-15 | Accepted | The approved scope includes this append-only adoption record. Approval of the replacement gate and activation remain pending. |
+| F-16 | Accepted | The root README provides governance navigation while preserving the policy directory and existing exclusions. |
+
+The Issue #14 review gate continues to apply, including to this amendment. The corrected candidate requires targeted technical re-review, independent human review, authorized isolated verification and destination control evidence, and exact-revision Owner acceptance. Central activation and this repository's separate review activation remain pending.
