@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.2.0
+
+Document risk-based review and framework adoption for applicable personal engineering projects.
+
+- Define review paths for low-risk solo work and collaborative changes, with independent human review where required. See the [review procedure](docs/repository-security.md#risk-based-change-review).
+- Define when projects adopt the AI Agent Governance Framework and the AI/ML Engineering Framework, with approved version pins, local verification, and acceptance. See [framework adoption](GOVERNANCE.md#framework-adoption).
+- Add project initialization, migration, and recovery guidance. Make the [README](README.md) the governance entry point and record decisions in the [adoption record](docs/adoption.md#issue-18-review-policy-and-framework-adoption).
+
+The Owner accepted the implementation. Central policy activation and repository-specific activation require separate decisions. The Issue #14 review gate remains in force until its replacement is approved, verified, and activated.
+
+Related work: [Issue #18](https://github.com/chathuranga-sudusinghe/.github/issues/18) and [PR #19](https://github.com/chathuranga-sudusinghe/.github/pull/19).
+
 ## v1.0.0
 
 Initial stable baseline for the personal GitHub community-health repository.
