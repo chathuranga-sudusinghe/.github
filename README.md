@@ -1,6 +1,22 @@
 # Personal GitHub policies
 
-These policies apply to repositories owned by [Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe). Vora Open Research and all organization-owned repositories have independent governance and licensing. `retail-demand-framework` is a collaborative ownership and licensing exception.
+This `.github` repository is the starting point for engineering and repository governance across applicable new and existing personal projects owned by [Chathuranga Sudusinghe](https://github.com/chathuranga-sudusinghe). Vora Open Research and all organization-owned repositories have independent governance and licensing. `retail-demand-framework` is a collaborative ownership and licensing exception.
+
+## Start here
+
+- **Starting a project or migrating an existing one?** Check [repository classification and scope](GOVERNANCE.md#classify-before-sharing), then use [project initialization and migration](docs/repository-setup-checklist.md#project-initialization-and-migration) to identify the applicable requirements, record approved framework versions, and plan local verification. The checklist includes an [Engineering and Governance section](docs/repository-setup-checklist.md#engineering-and-governance-readme-section) for project READMEs.
+- **Preparing or reviewing a change?** Use the [contribution and release policy](GOVERNANCE.md#contributions-and-releases) and the project's current review rules. This repository follows the [existing sole-maintainer procedure](docs/repository-security.md#independent-review-for-sole-maintainer-repositories). The [Issue #18 candidate](docs/repository-security.md#risk-based-change-review) uses change risk and affected controls to determine the review required, with an Owner-reviewed path for eligible low-risk solo work and independent human review for collaborative and higher-risk changes.
+
+## How governance is organized
+
+| Where to look | Responsibility |
+| --- | --- |
+| [Central repository policy](GOVERNANCE.md) | Repository governance, security, review, and when framework adoption applies. |
+| [AI Agent Governance Framework baseline](docs/references.md#governance-sources) | AI tool authority, permissions, oversight, and operational safeguards. |
+| [AI/ML Engineering Framework](docs/references.md#issue-18-framework-adoption-sources) | Technical engineering methods, lifecycle, architecture, and engineering evidence. |
+| [Adopting project](docs/repository-setup-checklist.md#project-initialization-and-migration) | Applicability, approved pins, local instructions and controls, verification, and acceptance. |
+
+## Policy directory
 
 | Policy | Use it for |
 | --- | --- |
@@ -27,7 +43,9 @@ Before publishing the pilot on `dev`, confirm the inheritance scope and exclusio
 
 ## AI agent governance
 
-This repository's [AGENTS.md](AGENTS.md) and [adoption record](docs/adoption.md) document its v3.0.1 baseline and verification status. Each project separately approves its pin, adopts the applicable instructions through an authorized read route, and verifies effective instructions and permissions for each tool. The [pinned adoption procedure](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/project-adoption.md) requires authorized access.
+- **This repository** uses the v3.0.1 agent-governance baseline documented in [AGENTS.md](AGENTS.md) and the [adoption record](docs/adoption.md). See that record for verified paths and evidence gaps. Each project approves its own pin and verifies its effective instructions and controls through the [pinned adoption procedure](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/project-adoption.md), which requires authorized access.
+- **Issue #18** is a [policy candidate](docs/adoption.md#issue-18-review-policy-and-framework-adoption). The Issue #14 review gate remains in force. The adoption record tracks the [review dispositions](docs/adoption.md#issue-18-technical-review-disposition), verification, Owner acceptance, central activation, and this repository's separate review activation.
+- **AI/ML Engineering Framework v3.0.0** is under development. Mandatory adoption depends on an approved stable release and the [project adoption and activation requirements](GOVERNANCE.md#framework-adoption).
 
 ## Personal profile
 
