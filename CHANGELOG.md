@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.3.0
+
+Adopt AI Agent Governance Framework v3.3.0, publish the solo review and citation policies, and expand the shared Code of Conduct.
+
+- Adopt AI Agent Governance Framework v3.3.0 for this repository, effective 2026-12-26. See the [activation record](docs/adoption.md#v330-activation-record) for the decision, open credential gap, and tool restrictions. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
+- Document the [solo-project review path](docs/repository-security.md#independent-ai-review-for-solo-projects). Once activated, it requires a read-only review by an authorized AI tool that had no role in the implementation, applicable checks, and recorded Owner approval. Independent human review becomes optional for solo projects. Collaborative projects keep their human peer-review requirements. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
+- Add [citation, reference register, and verification evidence requirements](GOVERNANCE.md#references-and-verification-evidence) for all governed projects. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
+- Expand the shared [Code of Conduct](CODE_OF_CONDUCT.md) with explicit scope, expected and unacceptable behavior, and fair and proportionate moderation. The private reporting contact and escalation route are unchanged. [Issue #24](https://github.com/chathuranga-sudusinghe/.github/issues/24)
+
+Publishing this release does not activate the solo review or citation policies. The citation and evidence requirements take effect when the Owner records central activation. Projects pinned to an earlier version keep their recorded baseline until they adopt the new version or record an approved exception. The solo review policy also requires local activation in each repository and takes effect on the date recorded there. Until then, existing baselines and review requirements apply.
+
+Related work: [PR #26](https://github.com/chathuranga-sudusinghe/.github/pull/26), [PR #27](https://github.com/chathuranga-sudusinghe/.github/pull/27), [PR #28](https://github.com/chathuranga-sudusinghe/.github/pull/28), [PR #29](https://github.com/chathuranga-sudusinghe/.github/pull/29), and [PR #30](https://github.com/chathuranga-sudusinghe/.github/pull/30).
+
 ## v1.2.0
 
 Document risk-based review and framework adoption for applicable personal engineering projects.
