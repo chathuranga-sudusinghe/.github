@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.0
+
+Activate the solo review and citation policies published in v1.3.0.
+
+- Record central activation of the v1.3.0 solo review and citation policies and local activation of the solo review policy for this repository. See the [activation record](docs/adoption.md#v130-policy-activation-record) for the effective date and known gaps. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
+- Keep the policy requirements unchanged from v1.3.0. Each other repository still needs its own local activation record for the solo review policy.
+
 ## v1.3.0
 
 Adopt AI Agent Governance Framework v3.3.0, publish the solo review and citation policies, and expand the shared Code of Conduct.

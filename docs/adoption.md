@@ -6,9 +6,9 @@ This is the project index for the effective framework pin and its procedures. Th
 
 | Item | Record |
 | --- | --- |
-| Effective pin | [v3.3.0](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.3.0) at [`a38ceee57d0f743cd92b96d56c3bad8b0152cc07`](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/commit/a38ceee57d0f743cd92b96d56c3bad8b0152cc07) from the effective date in the [adoption decision](#framework-v330-adoption-candidate). Until that date, use the [approved transition baseline](#approved-transition-and-rollback-baseline). |
+| Effective pin | [v3.3.0](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.3.0) at [`a38ceee57d0f743cd92b96d56c3bad8b0152cc07`](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/commit/a38ceee57d0f743cd92b96d56c3bad8b0152cc07) from the effective date in the [activation record](#v330-activation-record). Until that date, use the [approved transition baseline](#approved-transition-and-rollback-baseline). |
 | Pinned procedures | From the recorded effective date, use the v3.3.0 [governance core](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/a38ceee57d0f743cd92b96d56c3bad8b0152cc07/docs/governance-core.md), [project adoption procedure](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/a38ceee57d0f743cd92b96d56c3bad8b0152cc07/docs/project-adoption.md), and [AI tool governance](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/a38ceee57d0f743cd92b96d56c3bad8b0152cc07/docs/ai-tool-governance.md). |
-| Policy work | [Issue #25 local policy candidate](#issue-25-citation-and-evidence-candidate). |
+| Local review policy | [v1.3.0 policy activation record](#v130-policy-activation-record). |
 
 At each adoption or upgrade, check the [latest published upstream release](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases). Record the check date, latest published tag, selected tag and resolved commit, affected safeguards, and the Owner's adoption decision and effective date. If the latest release cannot be adopted, record why and keep the current pin in force. Use the effective pin and its procedure links for operational work. Keep the previous adoption and source records for traceability and rollback.
 
@@ -200,6 +200,8 @@ The Issue #14 review gate continues to apply, including to this amendment. The c
 
 ## Issue #25 citation and evidence candidate
 
+**Current status.** The [v1.3.0 policy activation record](#v130-policy-activation-record) records the activation decision, scope, and effective date. The text below preserves the candidate history.
+
 The citation and evidence requirements are a documentation candidate under [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25). Integration into `dev` follows the required review. The requirements take effect when the Owner accepts the exact released revision and records that acceptance as the central activation decision under the [verification and activation procedure](repository-setup-checklist.md#review-policy-verification-and-activation). Projects pinned to an earlier version continue to use their recorded baseline until they adopt the new version or record an approved exception.
 
 The candidate also includes the independent AI review procedure and its verification cases.
@@ -329,3 +331,38 @@ This entry follows the [activation procedure](#adoption-verification-and-activat
 **Credential decision, 2026-12-26.** A read-only check found that credentials with GitHub write access are available in the environment used by the AI tools. This does not meet the `AGENTS.md` requirement to keep push credentials outside agent access. The Owner was informed of the finding and decided to activate `v3.3.0` without changing the credentials. The gap remains open. The rule that reserves Git state changes and GitHub writes for the Owner is an instruction to the tools, with no verified technical block on these paths.
 
 **Tool-path restrictions.** Write denial, outbound restrictions and connector limits have not been tested for the Codex Desktop and Claude Desktop paths. No per-path denial results were found in the public records checked on 2026-12-26. Until evidence is recorded, use these paths for permitted read-only work and Owner-approved file edits that the Owner reviews as a diff. Git state changes and GitHub writes remain Owner-operated. Connectors, delegation, and other paths without recorded evidence remain restricted for project work.
+
+### v1.3.0 policy activation record
+
+This record activates the [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25) policies published in v1.3.0. It follows the [activation procedure](repository-setup-checklist.md#review-policy-verification-and-activation) and the [solo policy effective-date rule](repository-setup-checklist.md#issue-25-solo-policy-effective-date).
+
+| Item | Record |
+| --- | --- |
+| Accepted policy revision | [v1.3.0](https://github.com/chathuranga-sudusinghe/.github/releases/tag/v1.3.0) at [`d655ab3e82e9e1850dd7d9a3c063349656e6f098`](https://github.com/chathuranga-sudusinghe/.github/commit/d655ab3e82e9e1850dd7d9a3c063349656e6f098). |
+| Decision | On 2026-12-26, Chathuranga Sudusinghe accepted this revision, activated the central solo review and citation policies, and approved local activation of the solo review policy for this repository. The PR that integrates this record holds the Owner's approval. |
+| Effective date | The later of 2026-12-26 and the date this record is integrated into `dev`, using the +05:30 time zone. |
+| Central scope | Applicable personal repositories covered by [GOVERNANCE.md](../GOVERNANCE.md). Projects pinned to an earlier version keep their recorded baseline until they adopt v1.3.0 or record an approved exception. |
+| Local scope | This repository, `chathuranga-sudusinghe/.github`. Each other repository needs its own local activation record. |
+| Staffing model | Solo project with one maintainer. Changes implemented in whole or in part by another person follow the collaborative review procedure. |
+| Framework | AI Agent Governance Framework v3.3.0, effective under the [v3.3.0 activation record](#v330-activation-record). |
+| Prior review baseline | The [Issue #14 procedure](repository-security.md#independent-review-for-sole-maintainer-repositories) applies until the effective date. |
+| Recovery | Restore the Issue #14 procedure and the policy text at v1.2.0, `41ac62fe7359991391c0762fc62d3fc160713f85`, through a reviewed PR. Follow the [Owner recovery procedure](repository-setup-checklist.md#owner-recovery). |
+
+From the effective date, solo changes in this repository follow [Independent AI review for solo projects](repository-security.md#independent-ai-review-for-solo-projects). Independent human review is optional for those changes. The [citation and evidence requirements](../GOVERNANCE.md#references-and-verification-evidence) also take effect on that date.
+
+**Verification evidence, 2026-12-26**
+
+- **Host controls.** GitHub CLI reads showed a public repository with four active rulesets. Ruleset [28997970](https://github.com/chathuranga-sudusinghe/.github/rules/28997970) requires PRs and resolved conversations on `dev` and `main`, blocks deletion and force pushes, and has no bypass. Ruleset [28998181](https://github.com/chathuranga-sudusinghe/.github/rules/28998181) restricts updates to those branches, with a PR-only bypass for one repository role. Ruleset [28998265](https://github.com/chathuranga-sudusinghe/.github/rules/28998265) restricts tag creation, with a bypass for the same role. Ruleset [28998356](https://github.com/chathuranga-sudusinghe/.github/rules/28998356) blocks tag updates and deletion, with no bypass. Required native approvals are zero. Stale-review dismissal, latest-push approval, code-owner review, and required status checks are not configured.
+- **Earlier enforcement tests.** The [Issue #14 sandbox record](#isolated-sandbox-validation) covers only the actors and operations tested in `repository-protection-sandbox` on 2026-12-08, with the limits stated there. Enforcement in this repository was not tested for this activation.
+- **Review workflow.** Claude Opus 5.6 reviewed [PR #29](https://github.com/chathuranga-sudusinghe/.github/pull/29), and the revised diff was reviewed again. The reviewer suggested part of the final wording, which the Owner applied. Antigravity with Gemini Helium (High) reviewed [PR #30](https://github.com/chathuranga-sudusinghe/.github/pull/30) and [PR #32](https://github.com/chathuranga-sudusinghe/.github/pull/32), which Claude implemented. The revised diff in PR #32 was reviewed again. Each PR records its findings, and the Owner merged it.
+- **Release approval.** [PR #33](https://github.com/chathuranga-sudusinghe/.github/pull/33) records the Owner's approval of the exact v1.3.0 candidate and its local checks. No CI checks are configured.
+
+**Known gaps**
+
+- **Isolated scenarios.** None of the [candidate checks](repository-setup-checklist.md#independent-ai-review-candidate-checks) or the general activation cases were run in isolation for this activation. GitHub does not enforce the AI review requirement, so the Owner checks it manually before each merge.
+- **Host readback.** Classic branch protection, the accounts that hold the bypass role, and collaborator access were not checked.
+- **Recovery.** An Owner-held settings baseline and the Owner's ability to restore it were not verified for this record.
+- **Credentials and tools.** The credential gap and tool-path restrictions in the [v3.3.0 activation record](#v330-activation-record) remain open. The credential gap also departs from the [required security baseline](repository-security.md#required-baseline).
+- **Human review.** Independent human review was not obtained for the policy amendment or for v1.3.0. The Owner's exceptions are recorded in PR #29, PR #30, PR #32, and PR #33.
+
+By approving the PR that integrates this record, the Owner accepts these gaps and activates the policies without the isolated scenarios.

@@ -29,7 +29,7 @@ organization-owned repositories have independent governance and licensing.
 ## Start here
 
 - **Starting a project or migrating an existing one?** Check [repository classification and scope](GOVERNANCE.md#classify-before-sharing), then use [project initialization and migration](docs/repository-setup-checklist.md#project-initialization-and-migration) to identify the applicable requirements, record approved framework versions, and plan local verification. The checklist includes an [Engineering and Governance section](docs/repository-setup-checklist.md#engineering-and-governance-readme-section) for project READMEs.
-- **Preparing or reviewing a change?** Use the [contribution and release policy](GOVERNANCE.md#contributions-and-releases) and the project's recorded review baseline. See the [adoption record](docs/adoption.md#issue-25-citation-and-evidence-candidate) for the solo review candidate and its activation requirements.
+- **Preparing or reviewing a change?** Use the [contribution and release policy](GOVERNANCE.md#contributions-and-releases) and the project's recorded review baseline. See the [activation record](docs/adoption.md#v130-policy-activation-record) for the solo review policy in this repository.
 
 ## How governance is organized
 
@@ -69,7 +69,7 @@ Before publishing the pilot on `dev`, confirm the inheritance scope and exclusio
 
 - **This repository** follows [AGENTS.md](AGENTS.md) and the [effective framework record](docs/adoption.md#effective-framework). That record links the applicable upstream procedures and records verification evidence.
 - **Issue #18** records the earlier [risk-based review and framework adoption candidate](docs/adoption.md#issue-18-review-policy-and-framework-adoption). Issue #25 replaces its proposed low-risk-only solo review path for projects that activate the new policy. The framework adoption guidance and risk-based review depth still apply. The Issue #14 review gate applies while its baseline is in force.
-- **[Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)** proposes citation and evidence requirements and a solo review procedure. After local activation, solo projects require independent AI review, applicable checks, and Owner approval. Independent human review is optional. See the [adoption record](docs/adoption.md#issue-25-citation-and-evidence-candidate) for the Owner's decision and transition.
+- **[Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)** defines citation and evidence requirements and a solo review procedure, published in v1.3.0. Solo projects that activate the policy require independent AI review, applicable checks, and Owner approval. Independent human review is optional for them. See the [activation record](docs/adoption.md#v130-policy-activation-record) for the scope and effective date.
 - **AI/ML Engineering Framework v3.0.0** was recorded as under development as of 2026-12-10. Mandatory adoption depends on an approved stable release and the [project adoption and activation requirements](GOVERNANCE.md#framework-adoption). [Recorded status and limits](docs/references.md#issue-18-framework-adoption-sources)
 
 ## Personal profile
