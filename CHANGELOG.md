@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Expand the shared [Code of Conduct](CODE_OF_CONDUCT.md) with explicit scope, expected and unacceptable behavior, and fair and proportionate moderation. The private reporting contact and escalation route are unchanged. [Issue #24](https://github.com/chathuranga-sudusinghe/.github/issues/24)
 - Add requirements for citations in project documents, a maintained reference register, and recorded verification evidence for all projects governed by the [central policy](GOVERNANCE.md#references-and-verification-evidence). The requirements take effect when the Owner accepts the released version. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
 - Document the [solo-project review path](docs/repository-security.md#independent-ai-review-for-solo-projects). When the policy takes effect, solo projects require independent AI review, applicable checks, and recorded Owner approval. Independent human review is optional for solo projects. Collaborative projects follow their applicable human peer-review requirements. [Issue #25](https://github.com/chathuranga-sudusinghe/.github/issues/25)
 
